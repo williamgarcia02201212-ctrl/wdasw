@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "spearmace",
+  "version": "${version}",
+  "name": "SpearMace Client",
+  "description": "Modular PvP client",
+  "environment": "client",
+  "entrypoints": { "client": ["com.spearmace.SpearMaceClient"] },
+  "mixins": ["spearmace.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.4", "fabric-api": "*", "java": ">=21" }
+}
